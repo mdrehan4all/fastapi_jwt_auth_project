@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Mango",
+        "price": 100.0,
+        "created_by": "mdrehan4all"
+    },
+    {
+        "id": 2,
+        "name": "Banana",
+        "price": 100.0,
+        "created_by": "mdrehan4all"
+    }
+]
